@@ -1,1 +1,1 @@
-http://108.175.13.7/playlist.m3u
+https://raw.githubusercontent.com/compunilla/Tigre/refs/heads/main/rata.m3u
